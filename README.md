@@ -1,16 +1,18 @@
 # Hello, I'm Anesu Bowora
 <a href="https://www.linkedin.com/in/anesu-bowora/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-[Brief Introduction - Remove this afterwards]
+
 
 Cybersecurity professional specializing in Security Operations Center (SOC) monitoring, threat detection, and incident response. I help organizations strengthen their security posture by identifying suspicious activities, analyzing security events, and responding quickly to potential threats.
 
 With hands-on experience in SIEM platforms such as Splunk and Microsoft Sentinel, I actively monitor enterprise environments, investigate alerts, and conduct detailed log analysis across endpoints, servers, and network infrastructure
 
 ## Objective
-[Provide Objective - Remove this afterwards]]
 
-My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+
+Motivated cybersecurity professional pursuing a role as a SOC Analyst, with practical experience in network traffic analysis, log monitoring, and threat investigation.
+
+
 
 ## Skills
 [Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
